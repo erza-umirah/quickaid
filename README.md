@@ -1,5 +1,5 @@
 
-# quickaid-frontend
+# quickaid
 This repository created is to host the frontend of the QuickAid Helpdesk system. It is shared for team collaboration purposes so that other group members can view or edit and contribute to the frontend code. 
 
 # QuickAid – Smart Campus Helpdesk
